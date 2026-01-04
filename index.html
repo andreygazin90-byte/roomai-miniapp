@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>RoomAI</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation"></script>
+</head>
+<body>
+  <h2>Загрузите фото комнаты</h2>
+
+  <input type="file" id="upload" accept="image/*"><br><br>
+  <input type="color" id="colorPicker" value="#dddddd"><br><br>
+
+  <button onclick="applyAI()">Применить дизайн</button><br><br>
+
+  <canvas id="canvas"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
